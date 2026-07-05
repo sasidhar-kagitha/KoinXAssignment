@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/KoinXAssignment/static/css/main.506caa69.css",
+    "main.js": "/KoinXAssignment/static/js/main.bc494a65.js",
+    "static/js/453.40897070.chunk.js": "/KoinXAssignment/static/js/453.40897070.chunk.js",
+    "index.html": "/KoinXAssignment/index.html",
+    "main.506caa69.css.map": "/KoinXAssignment/static/css/main.506caa69.css.map",
+    "main.bc494a65.js.map": "/KoinXAssignment/static/js/main.bc494a65.js.map",
+    "453.40897070.chunk.js.map": "/KoinXAssignment/static/js/453.40897070.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.506caa69.css",
+    "static/js/main.bc494a65.js"
+  ]
+}
