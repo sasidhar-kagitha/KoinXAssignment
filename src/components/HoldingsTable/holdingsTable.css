@@ -1,0 +1,261 @@
+.holdings-card {
+    background-color: #0b0e17;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    color: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.holdings-card-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.holdings-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.holdings-table th, .holdings-table td {
+    padding: 14px 16px;
+    vertical-align: middle;
+}
+
+.holdings-table thead tr {
+    background-color: #101424;
+    border-bottom: 1px solid #1f2937;
+}
+
+.holdings-table th {
+    font-size: 13px;
+    font-weight: 600;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+.holdings-table tbody tr {
+    border-bottom: 1px solid #111827;
+    transition: background-color 0.2s ease;
+}
+
+.holdings-table tbody tr:hover {
+    background-color: #131826;
+}
+
+.holdings-table tbody tr.selected-row {
+    background-color: #16223f;
+    border-left: 2px solid #2563eb;
+}
+
+.align-right {
+    text-align: right !important;
+}
+
+.checkbox-align {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Custom Checkbox Design */
+.custom-checkbox-container {
+    position: relative;
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.custom-checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: transparent;
+    border: 2px solid #4b5563;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.custom-checkbox-container:hover input ~ .checkmark {
+    border-color: #3b82f6;
+}
+
+.custom-checkbox-container input:checked ~ .checkmark {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.custom-checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+}
+
+.custom-checkbox-container .checkmark:after {
+    left: 5px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Indeterminate checkbox style */
+.custom-checkbox-container input:indeterminate ~ .checkmark {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.custom-checkbox-container input:indeterminate ~ .checkmark:after {
+    display: block;
+    left: 4px;
+    top: 6px;
+    width: 6px;
+    height: 0;
+    border: solid white;
+    border-width: 2px 0 0 0;
+    transform: none;
+}
+
+/* Asset Info */
+.asset-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.coin-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.coin-meta {
+    display: flex;
+    flex-direction: column;
+}
+
+.coin-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.coin-symbol {
+    font-size: 12px;
+    color: #9ca3af;
+    text-transform: uppercase;
+}
+
+/* Typography elements */
+.bold-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.sub-text {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 2px;
+}
+
+.sub-header-text {
+    font-size: 10px;
+    color: #6b7280;
+    font-weight: normal;
+    text-transform: none;
+    margin-top: 2px;
+}
+
+.gain-loss {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.gain-loss.positive {
+    color: #10b981;
+}
+
+.gain-loss.negative {
+    color: #ef4444;
+}
+
+.gain-loss.neutral {
+    color: #9ca3af;
+}
+
+.amount-sell {
+    color: #ffffff;
+}
+
+/* View All Pagination */
+.view-all-container {
+    display: flex;
+    padding-top: 16px;
+    margin-top: 16px;
+    border-top: 1px solid #1f2937;
+}
+
+.view-all-btn {
+    background: none;
+    border: none;
+    color: #3b82f6;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.view-all-btn:hover {
+    color: #60a5fa;
+}
+
+@media (max-width: 1024px) {
+    .holdings-table th, .holdings-table td {
+        padding: 10px 12px;
+    }
+}
+
+.holdings-table th.sortable, .holdings-table th .sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.15s ease;
+}
+
+.holdings-table th.sortable:hover, .holdings-table th .sortable:hover {
+    color: #ffffff !important;
+}
+
+.sort-indicator-inactive {
+    color: #4b5563;
+    font-size: 11px;
+    margin-left: 4px;
+}
+

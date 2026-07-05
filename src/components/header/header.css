@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.header{
+    background-color: var(--navbar-bg);
+    height:60px;
+    display: flex;
+    padding: 1rem;
+    padding-left: 3rem !important;
+    box-shadow: 2px 2px 2px #010101;
+}
+
+.logo-container{
+    width:100px;
+    height: 60px;
+}
+
+.logo{
+    width: 100%;
+}
